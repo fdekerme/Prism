@@ -161,6 +161,14 @@ materials_cuda = RegularizedDecomposition(problem_cuda)
 
 On Apple hardware, the corresponding Metal backend is available through `RegularizedDecompositionProblemMetal` and `∇R_cross_similarity_op_gpu_metal`.
 
+## Performance Results
+
+Benchmark comparing the CPU sparse-matrix implementation with the GPU version with 1) Metal backend on an Apple M4 Max or 2) CUDA backend on a GTX 3090 for the $21 \times 21$ cross-similarity decomposition.
+
+<p align="center">
+  <img src="Figure_6.png" alt="Figure 6" width="660" />
+</p>
+
 ## Package Structure
 
 PrismMaterialDecomposition.jl is organized around a few core abstractions:
