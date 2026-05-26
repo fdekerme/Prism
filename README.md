@@ -74,13 +74,12 @@ The recommended way to install Julia is with Juliaup, the official Julia install
 
 ### 2. Install PrismMaterialDecomposition.jl
 
-If PrismMaterialDecomposition.jl has already been registered, install it with:
+You can install PrismMaterialDecomposition.jl with:
 
 ```julia
 using Pkg
 Pkg.add("PrismMaterialDecomposition")
 ```
-
 ## Quick Start
 
 The example below uses synthetic dual-energy images so it can be run without access to the repository datasets.
