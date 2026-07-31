@@ -184,13 +184,9 @@ The repository includes notebooks and scripts for larger experiments, including 
 
 ## Citation
 
-If you use PrismMaterialDecomposition.jl in academic work, please cite the associated paper when it becomes available online.
+If you use PrismMaterialDecomposition.jl in academic work, please cite the associated paper: 
 
-Suggested provisional citation text:
-
-> F. de Kermenguy et al., PRISM: an open-source framework for regularized material decomposition on a novel kV dual-layer imager, forthcoming.
-
-Once the article, DOI, or preprint link is public, this section should be updated with the final bibliographic reference.
+de Kermenguy F, et al. PRISM: An open-source framework for regularized material decomposition on a novel kV dual-layer imager. Med Phys. 2026; 53:e70499. https://doi.org/10.1002/mp.70499
 
 ## Disclaimer
 
